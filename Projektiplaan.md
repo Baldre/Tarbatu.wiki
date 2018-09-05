@@ -1,6 +1,6 @@
 ## Tehnoloogiad ja kodeerimiskeeled
 
-Postgres + Spring Boot(Java) + HTML + Bootstrap CSS
+Postgres + Spring Boot(Java) + HTML + Bootstrap CSS + JavaScript
 
 ## Meeskond
 Karl Erik Karindi
