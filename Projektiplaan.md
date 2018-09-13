@@ -9,7 +9,7 @@ Karl Jaagup Kask
 
 Karl Johannes Balder
 
-* Rollid jagunevad iga liikme vahel võrdselt ning eksperimenteerime ilma projektijuhita. Ülesannete jaotamiseks tegime endale exceli tabeli, kust näeme, kes antud hetkel mingi osaga tegeleb.
+Rollid jagunevad iga liikme vahel võrdselt ning eksperimenteerime ilma projektijuhita. Ülesannete jaotamiseks tegime endale exceli tabeli, kust näeme, kes antud hetkel mingi osaga tegeleb.
 
 
 ## Ajakava
