@@ -1,5 +1,5 @@
 
-## Sisu
+## Etappide jaotus
 
 ### I Etapp
 * Rakenduse koodirepositooriumi ülesseadmine
