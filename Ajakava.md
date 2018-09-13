@@ -17,3 +17,6 @@
 ### IV Etapp
 ### V Etapp
 ### VI Etapp
+* Päringute arvu ja mahu piiramine
+* Automaattestid
+* Jõudlustestid
