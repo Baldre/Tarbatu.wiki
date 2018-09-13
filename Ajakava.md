@@ -8,6 +8,14 @@
 
 ### II Etapp
 * Rakenduse ülesseadmine testkeskkonda
+* Andmete salvestamine andmebaasi
+* Andmebaasi andmete esitamine 
+* Agregeeritud andmete esitamine
+* Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
+* Leheosade hilisem laadimine
+* Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna
+* Autentimine (Google)
+* Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
 
 ### III Etapp
 * 
