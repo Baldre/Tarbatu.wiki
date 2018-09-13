@@ -11,6 +11,6 @@ Võimalik uuendada profiilipilti, andmeid ja parooli.
 Võimalik teostada päringuid kõiki liikmeid sisaldavas andmebaasis.
 
 ## Arvete jälgimine ja maksmine
-![](https://github.com/Baldre/VeebiRakProjekt/blob/master/src/main/resources/static/images/arved.png)
+![](https://github.com/Baldre/VeebiRakProjekt/blob/master/src/main/resources/static/images/maksmine.png)
 Pangalingi kasutamise võimalus arvete (kuumaksu) maksmiseks, ka võimalik tellida emailile teavitus arvete tekkimisel.
 On ka võimalik maksta mitu kuud ette.
