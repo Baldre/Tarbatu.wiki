@@ -10,7 +10,7 @@
 * Rakenduse ülesseadmine testkeskkonda
 
 ### III Etapp
-*
+* 
 *
 *
 
