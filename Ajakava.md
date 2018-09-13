@@ -1,8 +1,19 @@
+
 ## Sisu
 
 ### I Etapp
-
-* Prototüübi koodirepositooriumisse ülesseadmine
+* Rakenduse koodirepositooriumi ülesseadmine
 * Projektiplaan
 * Prototüüp
 
+### II Etapp
+* Rakenduse ülesseadmine testkeskkonda
+
+### III Etapp
+*
+*
+*
+
+### IV Etapp
+### V Etapp
+### VI Etapp
