@@ -18,12 +18,22 @@
 * Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
 
 ### III Etapp
-* 
-*
-*
+* CDN failide test
+* Andmete surumine
+* Pangalingi kasutamine
+* AJAX kasutamine
+* Veebilehel sisu esitamine kaardil
 
 ### IV Etapp
+* interaktiivne ehk rakendusesisene abiinfo
+* AJAX viited (bookmarks)
+* Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
+* XML-põhiste keelte kooskasutus
+* mitmekeelne kasutajaliides
+
 ### V Etapp
+* Autentimine (Smart ID)
+
 ### VI Etapp
 * Päringute arvu ja mahu piiramine
 * Automaattestid
