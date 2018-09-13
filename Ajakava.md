@@ -3,8 +3,8 @@
 
 ### I Etapp
 * Rakenduse koodirepositooriumi ülesseadmine
-* Projektiplaan
-* Prototüüp
+* [Projektiplaan](https://github.com/Baldre/VeebiRakProjekt/wiki/Projektiplaan)
+* [Prototüüp](https://github.com/Baldre/VeebiRakProjekt/wiki/Protot%C3%BC%C3%BCp)
 
 ### II Etapp
 * Rakenduse ülesseadmine testkeskkonda
