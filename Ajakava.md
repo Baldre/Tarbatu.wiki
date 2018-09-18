@@ -38,3 +38,5 @@
 * Päringute arvu ja mahu piiramine
 * Automaattestid
 * Jõudlustestid
+
+#### Kokku 78,2 punkti
