@@ -24,14 +24,14 @@
 * AJAX kasutamine
 * Veebilehel sisu esitamine kaardil
 
-### IV Etapp
+### IV Etapp - 9 punkti
 * interaktiivne ehk rakendusesisene abiinfo
 * AJAX viited (bookmarks)
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
 * XML-põhiste keelte kooskasutus
 * mitmekeelne kasutajaliides
 
-### V Etapp
+### V Etapp - 4,8 punkti
 * Autentimine (Smart ID)
 
 ### VI Etapp
