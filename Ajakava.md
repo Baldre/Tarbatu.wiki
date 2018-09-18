@@ -6,7 +6,7 @@
 * [Projektiplaan](https://github.com/Baldre/VeebiRakProjekt/wiki/Projektiplaan)
 * [Prototüüp](https://github.com/Baldre/VeebiRakProjekt/wiki/Protot%C3%BC%C3%BCp)
 
-### II Etapp
+### II Etapp - 21,8 punkti
 * Rakenduse ülesseadmine testkeskkonda
 * Andmete salvestamine andmebaasi
 * Andmebaasi andmete esitamine 
