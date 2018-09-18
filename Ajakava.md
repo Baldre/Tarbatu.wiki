@@ -1,7 +1,7 @@
 
 ## Etappide jaotus
 
-### I Etapp
+### I Etapp - 9 punkti
 * Rakenduse koodirepositooriumi ülesseadmine
 * [Projektiplaan](https://github.com/Baldre/VeebiRakProjekt/wiki/Projektiplaan)
 * [Prototüüp](https://github.com/Baldre/VeebiRakProjekt/wiki/Protot%C3%BC%C3%BCp)
