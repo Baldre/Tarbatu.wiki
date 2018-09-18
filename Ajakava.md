@@ -17,7 +17,7 @@
 * Autentimine (Google)
 * Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
 
-### III Etapp
+### III Etapp - 15,6 punkti
 * CDN failide test
 * Andmete surumine
 * Pangalingi kasutamine
