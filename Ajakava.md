@@ -34,7 +34,7 @@
 ### V Etapp - 4,8 punkti
 * Autentimine (Smart ID)
 
-### VI Etapp
+### VI Etapp - 18 punkti
 * Päringute arvu ja mahu piiramine
 * Automaattestid
 * Jõudlustestid
