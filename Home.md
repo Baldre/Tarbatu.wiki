@@ -15,3 +15,15 @@ Esimesel etapil kokku 9p
 5. SSL kasutamine (6p * 1.4 = 8.4p)
 
 Teisel etapil kokku 17.6p
+
+## Kolmandal etapil tehtud tööd:
+
+1. Andmete salvestamine andmebaasi (1 * 1.2 = 1.2p)
+2. Andmebaasi andmete esitamine (1 * 1.2 = 1.2p)
+3. XML keelte kasutamine (1 * 1.2 = 1.2p)
+4. Autentimine (3 * 1.2 = 3.6p)
+5. Veebilehel sisu esitamine kaardil (3 * 1.2 = 3.6p)
+6. Autoriseerimine (3 * 1.2 = 3.6p)
+??? 7. Meldimise järel näidatakse lehte (1 * 1.2 = 1.2p)
+
+Kolmandal etapil kokku 15.6p
