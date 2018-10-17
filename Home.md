@@ -24,7 +24,6 @@ Teisel etapil kokku 17.6p
 4. Autentimine (3 * 1.2 = 3.6p)
 5. Veebilehel sisu esitamine kaardil (3 * 1.2 = 3.6p)
 6. Autoriseerimine (3 * 1.2 = 3.6p)
-
-??? 7. Meldimise järel näidatakse lehte (1 * 1.2 = 1.2p)
+7. Meldimise järel näidatakse lehte (1 * 1.2 = 1.2p) ???
 
 Kolmandal etapil kokku 15.6p
