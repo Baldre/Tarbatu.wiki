@@ -33,3 +33,4 @@ Kolmandal etapil kokku 16.8p
 
 1. Internatsionaliseerimine (mitmekeelne kasutajaliides)
 2. AJAX kasutamine
+3. Automaatteavitus
