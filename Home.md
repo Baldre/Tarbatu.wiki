@@ -32,4 +32,4 @@ Kolmandal etapil kokku 16.8p
 ## Viiendal etapil tehtud tööd:
 
 1. Internatsionaliseerimine (mitmekeelne kasutajaliides)
-2. AJAX
+2. AJAX kasutamine
